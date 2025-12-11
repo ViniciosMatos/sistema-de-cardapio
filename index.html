@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardárpio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="//use.fontawesome.com/releases/v7.1.0/css/all.css">
+</head>
+
+<body class="container">
+    <header>
+        <h1>Cardápio Hotel</h1>
+        <div>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-circle-user"></i>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="select-sect">
+            <button class="bg-lightgray foods" id="foods" onclick="changeMenu(this)">Comidas</button>
+            <button class="drinks" id="drinks" onclick="changeMenu(this)" >Bebidas</button>
+        </div>
+
+        <section class="food-menu bg-lightgray" id="food-menu">
+            <div class="lunch">
+                <div class="name-value">
+                    <h3>Batata Frita</h3>
+                    <h3>R$ 10,00</h3>
+                </div>
+
+                <div class="desc-buy">
+                    <p>Descrição do lanche, arroz, feijão, batata frita, carne, salada.</p>
+                    <button>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="lunch">
+                <div class="name-value">
+                    <h3>Batata Frita</h3>
+                    <h3>R$ 10,00</h3>
+                </div>
+
+                <div class="desc-buy">
+                    <p>Descrição do lanche, arroz, feijão, batata frita, carne, salada aaaaaaaaaaaaaaaaaaaaaa
+                        aaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaa aaaaaaaaaaaaaaaaaaaa aaa a a
+                        aa aaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaa aaa aaaaaaaaa .</p>
+                    <button>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="drink-menu bg-lightgray" id="drink-menu">
+            <div class="drink">
+                <div class="name-value">
+                    <h3>Agua sem gás</h3>
+                    <h3>R$ 3,00</h3>
+                </div>
+
+                <div class="desc-buy">
+                    <p>Água mineral sem gás.</p>
+                    <button>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="drink">
+                <div class="name-value">
+                    <h3>Agua com gás</h3>
+                    <h3>R$ 3,00</h3>
+                </div>
+
+                <div class="desc-buy">
+                    <p>Água mineral com gás.</p>
+                    <button>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+
+    
+</html>
